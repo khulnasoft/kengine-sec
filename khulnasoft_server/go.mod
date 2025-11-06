@@ -1,6 +1,6 @@
 module github.com/khulnasoft/kengine/khulnasoft_server
 
-go 1.21
+go 1.23.0
 
 replace github.com/khulnasoft/kengine/khulnasoft_utils => ../khulnasoft_utils
 
@@ -12,10 +12,10 @@ require (
 	github.com/aws/aws-sdk-go v1.49.16
 	github.com/casbin/casbin/v2 v2.81.0
 	github.com/cenkalti/backoff/v4 v4.3.0
-	github.com/docker/docker v26.1.1+incompatible
+	github.com/docker/docker v28.0.0+incompatible
 	github.com/docker/go-connections v0.5.0 // indirect
 	github.com/docker/go-units v0.5.0 // indirect
-	github.com/go-chi/chi/v5 v5.0.8
+	github.com/go-chi/chi/v5 v5.2.2
 	github.com/go-chi/jwtauth/v5 v5.3.1
 	github.com/go-playground/locales v0.14.1
 	github.com/go-playground/pkg/v5 v5.22.0
@@ -32,7 +32,7 @@ require (
 	github.com/neo4j/neo4j-go-driver/v5 v5.20.0
 	github.com/pkg/errors v0.9.1
 	github.com/prometheus/client_golang v1.18.0
-	github.com/redis/go-redis/v9 v9.5.1
+	github.com/redis/go-redis/v9 v9.5.5
 	github.com/riandyrn/otelchi v0.5.1
 	github.com/rs/zerolog v1.32.0
 	github.com/samber/lo v1.39.0
@@ -42,20 +42,19 @@ require (
 	github.com/swaggest/openapi-go v0.2.44
 	github.com/twmb/franz-go v1.16.1
 	github.com/ugorji/go/codec v1.2.12
-	go.opentelemetry.io/otel v1.26.0
+	go.opentelemetry.io/otel v1.38.0
 	go.opentelemetry.io/otel/exporters/jaeger v1.17.0
 	go.opentelemetry.io/otel/sdk v1.26.0
-	go.opentelemetry.io/otel/trace v1.26.0
-	golang.org/x/crypto v0.22.0
-	golang.org/x/mod v0.12.0
-	golang.org/x/term v0.19.0
+	go.opentelemetry.io/otel/trace v1.38.0
+	golang.org/x/crypto v0.36.0
+	golang.org/x/mod v0.17.0
+	golang.org/x/term v0.30.0
 	gotest.tools v2.2.0+incompatible
 	k8s.io/api v0.29.0
 	k8s.io/apimachinery v0.29.0
 	k8s.io/client-go v0.29.0
 	k8s.io/metrics v0.29.0
 	k8s.io/utils v0.0.0-20240102154912-e7106e64919e
-
 )
 
 require github.com/khulnasoft/kengine/khulnasoft_utils v0.0.0-00010101000000-000000000000
@@ -64,9 +63,10 @@ require (
 	github.com/containerd/log v0.1.0 // indirect
 	github.com/moby/docker-image-spec v1.3.1 // indirect
 	github.com/sendgrid/rest v2.6.9+incompatible // indirect
+	go.opentelemetry.io/auto/sdk v1.1.0 // indirect
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.51.0 // indirect
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp v1.26.0 // indirect
-	golang.org/x/sync v0.7.0 // indirect
+	golang.org/x/sync v0.12.0 // indirect
 )
 
 require (
@@ -86,7 +86,7 @@ require (
 	github.com/fatih/structs v1.1.0 // indirect
 	github.com/felixge/httpsnoop v1.0.4 // indirect
 	github.com/gabriel-vasile/mimetype v1.4.2 // indirect
-	github.com/go-logr/logr v1.4.1 // indirect
+	github.com/go-logr/logr v1.4.3 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-openapi/jsonpointer v0.19.6 // indirect
 	github.com/go-openapi/jsonreference v0.20.2 // indirect
@@ -95,10 +95,10 @@ require (
 	github.com/go-playground/form/v4 v4.2.1 // indirect
 	github.com/goccy/go-json v0.10.2 // indirect
 	github.com/gogo/protobuf v1.3.2 // indirect
-	github.com/golang-jwt/jwt/v4 v4.4.2 // indirect
+	github.com/golang-jwt/jwt/v4 v4.5.2 // indirect
 	github.com/golang/protobuf v1.5.4 // indirect
 	github.com/google/gnostic-models v0.6.8 // indirect
-	github.com/google/go-cmp v0.6.0 // indirect
+	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/go-querystring v1.1.0 // indirect
 	github.com/google/gofuzz v1.2.0 // indirect
 	github.com/huandu/xstrings v1.3.3 // indirect
@@ -145,14 +145,13 @@ require (
 	github.com/twmb/franz-go/pkg/kadm v1.11.0 // indirect
 	github.com/twmb/franz-go/pkg/kmsg v1.7.0 // indirect
 	go.opentelemetry.io/contrib v1.0.0 // indirect
-	go.opentelemetry.io/otel/metric v1.26.0 // indirect
+	go.opentelemetry.io/otel/metric v1.38.0 // indirect
 	golang.org/x/exp v0.0.0-20220303212507-bbda1eaf7a17 // indirect
-	golang.org/x/net v0.24.0 // indirect
-	golang.org/x/oauth2 v0.12.0 // indirect
-	golang.org/x/sys v0.20.0 // indirect
-	golang.org/x/text v0.15.0 // indirect
+	golang.org/x/net v0.38.0 // indirect
+	golang.org/x/oauth2 v0.27.0 // indirect
+	golang.org/x/sys v0.31.0 // indirect
+	golang.org/x/text v0.23.0 // indirect
 	golang.org/x/time v0.5.0 // indirect
-	google.golang.org/appengine v1.6.7 // indirect
 	google.golang.org/protobuf v1.34.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
